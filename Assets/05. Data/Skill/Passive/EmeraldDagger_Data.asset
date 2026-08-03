@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af2ae3b664181d488fa30118a73b7e6, type: 3}
+  m_Name: EmeraldDagger_Data
+  m_EditorClassIdentifier: Assembly-CSharp::SkillData
+  skillName: "\uC5D0\uBA54\uB784\uB4DC  \uB2E8\uAC80"
+  skillType: 1
+  activeBallType: 0
+  passiveEffectType: 4
+  icon: {fileID: -4751796939026496796, guid: 2f9b6faeab819d64e80be6e99b1bf674, type: 3}
+  description: 
+  levelDescriptions:
+  - "\uC801 \uD6C4\uBA74 \uD0C0\uACA9 \uC2DC \uCE58\uBA85\uD0C0 \uD655\uB960 20%
+    \uC99D\uAC00 (\uD0C0\uACA9\uD55C \uC801 \uD55C\uC815 1\uD68C)"
+  - "\uC801 \uD6C4\uBA74 \uD0C0\uACA9 \uC2DC \uCE58\uBA85\uD0C0 \uD655\uB960 30%
+    \uC99D\uAC00 (\uD0C0\uACA9\uD55C \uC801 \uD55C\uC815 1\uD68C)"
+  - "\uC801 \uD6C4\uBA74 \uD0C0\uACA9 \uC2DC \uCE58\uBA85\uD0C0 \uD655\uB960 40%
+    \uC99D\uAC00 (\uD0C0\uACA9\uD55C \uC801 \uD55C\uC815 1\uD68C)"
+  maxLevel: 3

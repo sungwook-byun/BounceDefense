@@ -1,0 +1,59 @@
+# ==========================
+# Unity
+# ==========================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+MemoryCaptures/
+ProfilerCaptures/
+
+# Auto Generated Visual Studio files
+.vs/
+.idea/
+
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Unity cache
+*.pidb.meta
+*.pdb
+*.mdb
+*.opendb
+
+# Crash reports
+sysinfo.txt
+
+# Addressables build
+ServerData/
+
+# Rider
+.idea/
+
+# VSCode
+.vscode/
+
+# Temporary
+*.bak
+*.orig
+*.rej
+
+# If not needed in repository
+.agents/

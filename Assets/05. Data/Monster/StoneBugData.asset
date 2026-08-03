@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3355e8ef61b673478121a7a0a3caef2, type: 3}
+  m_Name: StoneBugData
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterData
+  monsterName: StoneBug
+  monsterPrefab: {fileID: 8421507732286901202, guid: f16cc4ba849806d438087d9a50b2ba67, type: 3}
+  maxHealth: 50
+  attackDamage: 100
+  expReward: 30
+  gridSize: {x: 2, y: 1}
+  poolPrewarmCount: 3

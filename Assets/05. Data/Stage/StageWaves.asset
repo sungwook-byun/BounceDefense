@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13150e6c4a0a3414eb696acbc9d25a74, type: 3}
+  m_Name: StageWaves
+  m_EditorClassIdentifier: Assembly-CSharp::StageWaves
+  waves:
+  - waveNumber: 1
+    monsters:
+    - monsterData: {fileID: 11400000, guid: 91fe550e0abafce459e140250e800290, type: 2}
+      count: 4
+    - monsterData: {fileID: 11400000, guid: 1f6fd3ba04d05f74fa4780ff886ffe0a, type: 2}
+      count: 2
+    - monsterData: {fileID: 11400000, guid: 612aaf677eb4c00458ea2f8585ac9360, type: 2}
+      count: 4
+    - monsterData: {fileID: 11400000, guid: 4de1deb058906e1448d5cded65c0f6b8, type: 2}
+      count: 2
+  - waveNumber: 1
+    monsters:
+    - monsterData: {fileID: 11400000, guid: 91fe550e0abafce459e140250e800290, type: 2}
+      count: 4
+    - monsterData: {fileID: 11400000, guid: 1f6fd3ba04d05f74fa4780ff886ffe0a, type: 2}
+      count: 2
+    - monsterData: {fileID: 11400000, guid: 612aaf677eb4c00458ea2f8585ac9360, type: 2}
+      count: 4
+    - monsterData: {fileID: 11400000, guid: 4de1deb058906e1448d5cded65c0f6b8, type: 2}
+      count: 2
+  - waveNumber: 1
+    monsters:
+    - monsterData: {fileID: 11400000, guid: 91fe550e0abafce459e140250e800290, type: 2}
+      count: 4
+    - monsterData: {fileID: 11400000, guid: 1f6fd3ba04d05f74fa4780ff886ffe0a, type: 2}
+      count: 2
+    - monsterData: {fileID: 11400000, guid: 612aaf677eb4c00458ea2f8585ac9360, type: 2}
+      count: 4
+    - monsterData: {fileID: 11400000, guid: 4de1deb058906e1448d5cded65c0f6b8, type: 2}
+      count: 2
+  - waveNumber: 1
+    monsters:
+    - monsterData: {fileID: 11400000, guid: 91fe550e0abafce459e140250e800290, type: 2}
+      count: 4
+    - monsterData: {fileID: 11400000, guid: 1f6fd3ba04d05f74fa4780ff886ffe0a, type: 2}
+      count: 2
+    - monsterData: {fileID: 11400000, guid: 612aaf677eb4c00458ea2f8585ac9360, type: 2}
+      count: 4
+    - monsterData: {fileID: 11400000, guid: 4de1deb058906e1448d5cded65c0f6b8, type: 2}
+      count: 2

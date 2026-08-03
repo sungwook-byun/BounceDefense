@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9af2ae3b664181d488fa30118a73b7e6, type: 3}
+  m_Name: IceBall_Data
+  m_EditorClassIdentifier: Assembly-CSharp::SkillData
+  skillName: "\uC544\uC774\uC2A4 \uBCFC"
+  skillType: 0
+  activeBallType: 2
+  passiveEffectType: 0
+  icon: {fileID: 498749362002363885, guid: 672137f12c8a6d943979f9828882ef49, type: 3}
+  description: ice ball attack
+  levelDescriptions:
+  - "30% \uD655\uB960\uB85C 5\uCD08 \uB0C9\uB3D9. \uC774\uB3D9\uC18D\uB3C4 10% \uAC10\uC18C,
+    \uCD94\uAC00 \uD53C\uD574 10% "
+  - "35% \uD655\uB960\uB85C 6\uCD08 \uB0C9\uB3D9. \uC774\uB3D9\uC18D\uB3C4 15% \uAC10\uC18C,
+    \uCD94\uAC00 \uD53C\uD574 15%"
+  - "40% \uD655\uB960\uB85C 7\uCD08 \uB0C9\uB3D9. \uC774\uB3D9\uC18D\uB3C4 20% \uAC10\uC18C,
+    \uCD94\uAC00 \uD53C\uD574 20%"
+  maxLevel: 3
